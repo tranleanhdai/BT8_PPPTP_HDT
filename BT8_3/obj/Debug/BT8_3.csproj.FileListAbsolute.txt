@@ -1,0 +1,10 @@
+C:\Users\tranl\source\repos\BT_8\BT8_3\bin\Debug\BT8_3.exe.config
+C:\Users\tranl\source\repos\BT_8\BT8_3\bin\Debug\BT8_3.exe
+C:\Users\tranl\source\repos\BT_8\BT8_3\bin\Debug\BT8_3.pdb
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.csproj.AssemblyReference.cache
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.Form1.resources
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.Properties.Resources.resources
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.csproj.GenerateResource.cache
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.csproj.CoreCompileInputs.cache
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.exe
+C:\Users\tranl\source\repos\BT_8\BT8_3\obj\Debug\BT8_3.pdb
